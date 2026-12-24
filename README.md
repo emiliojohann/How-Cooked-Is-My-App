@@ -8,7 +8,7 @@ I turned my two submission guides into **28 iOS checks and 28 Android checks** y
 
 ## Check your app
 
-1. Unzip the reviewed checklist beside your app. If you already downloaded this folder, use the included [SKILL.md](SKILL.md). Nothing to install.
+1. [Download the checklist ZIP](https://github.com/emiliojohann/How-Cooked-Is-My-App/archive/671743e5cc86a41aec82fac26da770a5d015a1a6.zip) and unzip it beside your app. [Inspect this exact version](https://github.com/emiliojohann/How-Cooked-Is-My-App/tree/671743e5cc86a41aec82fac26da770a5d015a1a6) first if you prefer. Nothing to install.
 2. **Protect your code.** Use a copy without secrets, signing files or customer data. Give the agent read-only access to just those two folders. Disable shell, network and integrations. If code must stay on your machine, use a local model. [Privacy guide](SECURITY.md)
 3. Point your agent to the unzipped folder and paste this:
 
