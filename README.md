@@ -52,7 +52,7 @@ The last two are follow-ups, not failures. The report groups them by where to lo
 
 **Privacy policy · IOS-12 · Open · Partially verifiable**
 
-- [ ] The app has a privacy link (`Settings.swift:31`). Open **Apps → your app → App Privacy**. Check that the listed URL opens signed out and covers this app. If it's missing or broken, correct the URL and reopen it in a private window.
+- [ ] The app has a privacy link (`Settings.swift: 31`). Open **Apps → your app → App Privacy**. Check that the listed URL opens signed out and covers this app. If it's missing or broken, correct the URL and reopen it in a private window.
 
 **Paid Apps Agreement · IOS-18 · Open · Human verification required**
 

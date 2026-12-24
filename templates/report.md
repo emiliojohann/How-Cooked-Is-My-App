@@ -18,7 +18,7 @@ These describe evidence, not additional problems. Omit empty sections below.
 
 ## Fix first
 
-[ID · outcome · evidence category] — [observed behavior, relative file:line or screen] → [smallest fix and retest]. [Rule or recommended practice]
+[ID · outcome · evidence category] — [observed behavior, relative file: line or screen] → [smallest fix and retest]. [Rule or recommended practice]
 
 ## What's left to check
 

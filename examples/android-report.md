@@ -4,7 +4,7 @@ Fictional excerpt, not a full audit.
 
 **Fix reviewer access first.** The reviewer can't sign back in without a text message sent to you.
 
-- **AND-05 · Blocker · Automatically verifiable** — release test `review-login.md:12` stops at SMS on the second sign-in. Provide a reusable review account that doesn't depend on your phone. Keep ordinary user security intact. Test twice from another device. [Google: app access](https://support.google.com/googleplay/android-developer/answer/9859455?hl=en)
+- **AND-05 · Blocker · Automatically verifiable** — release test `review-login.md: 12` stops at SMS on the second sign-in. Provide a reusable review account that doesn't depend on your phone. Keep ordinary user security intact. Test twice from another device. [Google: app access](https://support.google.com/googleplay/android-developer/answer/9859455?hl=en)
 
 <details>
 <summary>What's left to check · 2 tasks in Play Console</summary>
@@ -23,4 +23,4 @@ If you can't see a setting, ask the account owner to confirm it. Reply with each
 
 ## Evidence and exclusions
 
-- **AND-09 · Pass · Automatically verifiable** — `app/build.gradle.kts:18` sets release versionCode to 43. The supplied Play export lists 42 as the highest prior code.
+- **AND-09 · Pass · Automatically verifiable** — `app/build.gradle.kts: 18` sets release versionCode to 43. The supplied Play export lists 42 as the highest prior code.
